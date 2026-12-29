@@ -1,0 +1,5 @@
+# Normalize text files to LF in the repository; GitHub renders Markdown and PowerShell reads LF fine.
+* text=auto eol=lf
+
+# Keep skill assets byte-faithful
+skills/** -text
