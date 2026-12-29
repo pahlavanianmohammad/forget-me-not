@@ -3,6 +3,13 @@
 All notable changes to **Forget Me Not** are listed here, newest first.
 Versions follow [semantic versioning](https://semver.org/).
 
+## Unreleased
+
+### Added
+
+- Simplified Chinese translation of the README (`README.zh-CN.md`), with language links across all
+  three READMEs.
+
 ## 3.2.0 — 2026-12-28
 
 The version in this repository: rewritten lean inside QwenWork.

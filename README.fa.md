@@ -14,7 +14,7 @@
 ![built for](https://img.shields.io/badge/built%20for-QwenWork-8957e5?style=flat-square)
 ![helper](https://img.shields.io/badge/helper-Windows%20PowerShell-0078d4?style=flat-square)
 
-**فارسی** · [English](README.md)
+**فارسی** · [English](README.md) · [简体中文](README.zh-CN.md)
 
 </div>
 
@@ -322,8 +322,9 @@ Copy-Item -Recurse -Force "$env:TEMP\forget-me-not\skills\forget-me-not" "$env:U
 
 ```text
 forget-me-not/
-├── README.md                     ← اینجا
-├── README.fa.md                  ← نسخهٔ فارسی
+├── README.md                     ← نسخهٔ اصلی (انگلیسی)
+├── README.fa.md                  ← نسخهٔ فارسی (همین فایل)
+├── README.zh-CN.md               ← نسخهٔ چینی ساده‌شده
 ├── CHANGELOG.md
 ├── LICENSE
 ├── .gitattributes
@@ -371,7 +372,7 @@ forget-me-not/
 کنم. پس هر تکرار ریشه در یک اجرای واقعی دارد — تاریخچهٔ تغییرات مثل فهرستی از درس‌هاست — و انسان
 تصمیم‌گیرندهٔ نهایی است که مهارت چه بشود.
 
-**ساخته‌شده با QwenWork.** همین مخزن — README، ترجمهٔ فارسی، تاریخچه، انتشار — را QwenWork جمع کرد،
+**ساخته‌شده با QwenWork.** همین مخزن — README، ترجمهٔ فارسی و چینی، تاریخچه، انتشار — را QwenWork جمع کرد،
 و اجرای انتشارش هم با «فراموشم نکن» چک‌پوینت داشت.
 
 ---

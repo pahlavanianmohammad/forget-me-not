@@ -12,7 +12,7 @@ where the work really stopped — instead of restarting from zero and paying twi
 ![built for](https://img.shields.io/badge/built%20for-QwenWork-8957e5?style=flat-square)
 ![helper](https://img.shields.io/badge/helper-Windows%20PowerShell-0078d4?style=flat-square)
 
-**English** · [فارسی](README.fa.md)
+**English** · [فارسی](README.fa.md) · [简体中文](README.zh-CN.md)
 
 </div>
 
@@ -343,6 +343,7 @@ says `version: 3.2.0`. Adjust the destination if your QwenWork keeps its skills 
 forget-me-not/
 ├── README.md                     ← you are here
 ├── README.fa.md                  ← Persian translation
+├── README.zh-CN.md               ← Simplified Chinese translation
 ├── CHANGELOG.md
 ├── LICENSE
 ├── .gitattributes
@@ -391,7 +392,7 @@ proposed as suggestions; each one waits for me and I choose whether to apply it 
 every iteration is grounded in an actual run — the changelog reads like a list of lessons — and a
 human stays in charge of what the skill becomes.
 
-**Made with QwenWork.** This repository — README, Persian translation, changelog, release — was
+**Made with QwenWork.** This repository — README, Persian and Chinese translations, changelog, release — was
 assembled by QwenWork, and the publishing run itself was checkpointed with Forget Me Not.
 
 ---
